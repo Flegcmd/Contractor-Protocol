@@ -1,0 +1,18 @@
+{
+	"id": "example_mod",
+	"name": "Príkladový Mod",
+	"version": "1.0.0",
+	"author": "Tvoje Meno",
+	"description": "Toto je príklad, ako vytvoriť mod pre Contractor Protocol",
+	"dependencies": [],
+	"load_order": 100,
+	"scripts": [
+        "scripts/main.gd"
+	],
+	"data_overrides": [
+        "data/custom_tiles.json"
+	],
+	"assets": [
+        "assets/"
+	]
+}
